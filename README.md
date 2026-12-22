@@ -1,2 +1,1 @@
 - 👋 Hi, I’m @KariKucenk
-- 👀 I’m interested in small coding and scripting :) 
